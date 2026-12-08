@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2256-minimum-average-difference](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2256-minimum-average-difference) |
 | [2347-best-poker-hand](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2347-best-poker-hand) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0209-minimum-size-subarray-sum) |
+| [2256-minimum-average-difference](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3903-smallest-stable-index-i) |
 ## Simulation
 |  |
