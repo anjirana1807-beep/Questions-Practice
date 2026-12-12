@@ -164,12 +164,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [4102-count-valid-substrings-i](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/4102-count-valid-substrings-i) |
 ## Enumeration
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3499-maximize-active-section-with-trade-i) |
+| [4102-count-valid-substrings-i](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/4102-count-valid-substrings-i) |
 ## Greedy
 |  |
 | ------- |
