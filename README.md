@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0897-increasing-order-search-tree](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0938-range-sum-of-bst) |
 | [1254-number-of-closed-islands](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1254-number-of-closed-islands) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1254-number-of-closed-islands) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 ## Union-Find
 |  |
 | ------- |
@@ -216,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0997-find-the-town-judge) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 ## Matrix
 |  |
 | ------- |
