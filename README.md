@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1800-maximum-ascending-subarray-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2256-minimum-average-difference](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2256-minimum-average-difference) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0202-happy-number) |
 | [0969-pancake-sorting](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0969-pancake-sorting) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
 |  |
