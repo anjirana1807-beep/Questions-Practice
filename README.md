@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0354-russian-doll-envelopes) |
 | [0542-01-matrix](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0846-hand-of-straights](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0846-hand-of-straights) |
 | [0877-stone-game](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0904-fruit-into-baskets) |
 | [0969-pancake-sorting](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0969-pancake-sorting) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0767-reorganize-string](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0767-reorganize-string) |
+| [0846-hand-of-straights](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0846-hand-of-straights) |
 | [0904-fruit-into-baskets](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0997-find-the-town-judge) |
 | [1331-rank-transform-of-an-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1331-rank-transform-of-an-array) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0354-russian-doll-envelopes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0767-reorganize-string](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0767-reorganize-string) |
+| [0846-hand-of-straights](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0846-hand-of-straights) |
 | [0969-pancake-sorting](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0969-pancake-sorting) |
 | [1331-rank-transform-of-an-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -208,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0767-reorganize-string) |
+| [0846-hand-of-straights](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0846-hand-of-straights) |
 | [0969-pancake-sorting](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0969-pancake-sorting) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
