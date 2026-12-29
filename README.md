@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0547-number-of-provinces](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0695-max-area-of-island) |
 | [0897-increasing-order-search-tree](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0938-range-sum-of-bst) |
 | [1254-number-of-closed-islands](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1254-number-of-closed-islands) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0354-russian-doll-envelopes) |
 | [0542-01-matrix](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0695-max-area-of-island](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0695-max-area-of-island) |
 | [0846-hand-of-straights](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0846-hand-of-straights) |
 | [0877-stone-game](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0904-fruit-into-baskets) |
@@ -243,12 +245,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0542-01-matrix](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0695-max-area-of-island) |
 | [1254-number-of-closed-islands](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1254-number-of-closed-islands) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 ## Union-Find
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0695-max-area-of-island) |
 | [1254-number-of-closed-islands](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1254-number-of-closed-islands) |
 ## Graph Theory
 |  |
@@ -262,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0542-01-matrix](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0542-01-matrix) |
+| [0695-max-area-of-island](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0695-max-area-of-island) |
 | [1254-number-of-closed-islands](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1254-number-of-closed-islands) |
 ## Sliding Window
 |  |
