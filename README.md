@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0969-pancake-sorting](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0969-pancake-sorting) |
 | [0997-find-the-town-judge](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0997-find-the-town-judge) |
 | [1254-number-of-closed-islands](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1254-number-of-closed-islands) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0846-hand-of-straights) |
 | [0904-fruit-into-baskets](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0997-find-the-town-judge) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2062-count-vowel-substrings-of-a-string) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0846-hand-of-straights) |
 | [0969-pancake-sorting](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0969-pancake-sorting) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -213,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0846-hand-of-straights) |
 | [0969-pancake-sorting](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0969-pancake-sorting) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
