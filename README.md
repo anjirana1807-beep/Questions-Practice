@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0278-first-bad-version) |
 | [0354-russian-doll-envelopes](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0354-russian-doll-envelopes) |
 | [0450-delete-node-in-a-bst](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0450-delete-node-in-a-bst) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -375,4 +376,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anjirana1807-beep/Questions-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
